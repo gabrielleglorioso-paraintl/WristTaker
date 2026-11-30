@@ -32,12 +32,17 @@ Required Features
 - Remove products.
 - Calculate product subtotals and order totals.
 
- 7. Checkout and Order Recording
+ 7. Checkout and Order Placement
 - Collect customer contact information.
-- Collect delivery details.
-- Record customer orders.
-- Generate a unique order reference.
-- Record the selected fulfillment method.
+- Collect delivery information for home delivery.
+- Allow customers to choose home delivery
+  or store pickup.
+- Support Cash on Delivery (COD) for
+  home delivery orders.
+- Support cash payment upon store pickup.
+- Record the selected payment method.
+- Generate a unique order reference number.
+- Save customer orders in the system.
 
  8. Inventory Management
 - Check product stock before accepting orders.
@@ -88,7 +93,7 @@ Exclusions (Not Included in the Initial Version)
 | View Watch Product Details | US-05 | Given I am viewing the watch catalog, When I select a particular watch, Then the website displays its product image, brand, model, price, specifications, and availability. |
 | Search Watches | US-06 | Given the product catalog contains a watch with the brand name Seiko, When I enter Seiko in the search bar, Then the website displays matching watches from the product catalog. |
 | Shopping Cart | US-07 | Given I am viewing an available watch, When I click the Add to Cart button, Then the selected watch appears in my shopping cart with its correct price, quantity, and subtotal. |
-| Checkout and Order Recording | US-08 | Given I am logged in and my shopping cart contains available watches, When I provide the required contact and delivery information and submit my order, Then the system saves my order and displays a unique order reference number. |
+| Checkout and COD Order Recording | US-08 | Given I am logged in and my shopping cart contains available watches, When I provide the required contact and delivery information, select COD, and submit my order, Then the system saves my order with COD as the payment method and displays a unique order reference number. |
 | Product Inventory Management | US-09 | Given a watch has an available stock of 5 units, When a customer successfully places an order for 1 unit, Then the available stock is updated to 4 units. |
 | Customer Order History and Status | US-10 | Given I am logged in to my customer account and have an existing order, When I open my order history, Then the website displays my order details and current order status. |
 | Administrator Order Management | US-11 | Given I am logged in to the admin dashboard and a customer has an existing order, When I update the order status, Then the system saves the new status and displays it in the order records. |
