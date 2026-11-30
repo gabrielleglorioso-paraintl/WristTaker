@@ -75,3 +75,21 @@ Exclusions (Not Included in the Initial Version)
   selected as team-approved options.
 - Confirm store pickup with the client before
   finalizing this feature.
+
+
+## Requirements Traceability Table
+
+| Feature | Story ID | Acceptance Condition |
+|---|---|---|
+| Administrator Login and Dashboard | US-01 | Given I am on the admin login page, When I enter valid administrator credentials, Then I can access the admin dashboard. |
+| Manage Watch Products | US-02 | Given I am logged in to the admin dashboard, When I add a new watch with its required product information, Then the watch is added to the product catalog with its correct details and stock quantity. |
+| Customer Registration and Login | US-03 | Given I have a registered customer account, When I enter my correct login credentials, Then I can access my customer account. |
+| Browse Watches by Category | US-04 | Given the product catalog contains watches from different categories, When I select a specific watch category, Then the website displays the watches belonging to that category. |
+| View Watch Product Details | US-05 | Given I am viewing the watch catalog, When I select a particular watch, Then the website displays its product image, brand, model, price, specifications, and availability. |
+| Search Watches | US-06 | Given the product catalog contains a watch with the brand name Seiko, When I enter Seiko in the search bar, Then the website displays matching watches from the product catalog. |
+| Shopping Cart | US-07 | Given I am viewing an available watch, When I click the Add to Cart button, Then the selected watch appears in my shopping cart with its correct price, quantity, and subtotal. |
+| Checkout and Order Recording | US-08 | Given I am logged in and my shopping cart contains available watches, When I provide the required contact and delivery information and submit my order, Then the system saves my order and displays a unique order reference number. |
+| Product Inventory Management | US-09 | Given a watch has an available stock of 5 units, When a customer successfully places an order for 1 unit, Then the available stock is updated to 4 units. |
+| Customer Order History and Status | US-10 | Given I am logged in to my customer account and have an existing order, When I open my order history, Then the website displays my order details and current order status. |
+| Administrator Order Management | US-11 | Given I am logged in to the admin dashboard and a customer has an existing order, When I update the order status, Then the system saves the new status and displays it in the order records. |
+
