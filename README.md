@@ -18,3 +18,12 @@ Setup
 3. Run npm install in the project folder.
 4. Start the app with npm start.
 5. Open http://localhost:3000 in your browser.
+
+Frontend React + Vite setup
+1. Open a terminal and navigate to the frontend folder:
+   cd frontend
+2. Install the frontend dependencies:
+   npm install
+3. Start the Vite development server:
+   npm run dev
+4. Open the local URL shown in the terminal, usually http://localhost:5173.
