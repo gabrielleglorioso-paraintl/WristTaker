@@ -70,10 +70,12 @@
 8. Integrated online payment gateways.
 
 ## Payment Policy
-- The initial system will record customer orders only.
-- The payment method will be determined later with the client.
-- No online payment processing will be implemented
-  in the initial version.
+- Home delivery orders support Cash on Delivery (COD).
+- Store pickup orders are paid in cash upon collection.
+- The system records the selected payment method
+  with each customer order.
+- Automatic online payment processing is not
+  included in the initial version.
 
 ## Fulfillment Note
 - Home delivery and store pickup were previously
